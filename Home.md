@@ -7,7 +7,7 @@
 * **Country** Norway.                                                                               
 * **Job** Game Developer                                                                            
 * **What engine I use** I use [Godot](https://godotengine.org/) engine atm but I used Unity before and still can.               
-* **Script language** I use atm `GDsctipt` but I used `C#` before when I worked on Unity projects.     
+* **Script language** I use atm [GDscript](https://docs.godotengine.org/en/3.1/getting_started/scripting/gdscript/index.html) but I used `C#` before when I worked on Unity projects.     
 
 
 ***
