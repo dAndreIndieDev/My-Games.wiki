@@ -2,7 +2,7 @@
 
 ***
 
-* **Username** Root.                                                                          
+* **Username** dRoot.                                                                          
 * **Date of birth** 8 March 1999 (age 20).                                                          
 * **Country** Norway.                                                                               
 * **Job** Game Developer                                                                            
