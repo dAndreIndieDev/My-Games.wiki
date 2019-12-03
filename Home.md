@@ -13,4 +13,4 @@
 ***
 
 **Note**
- `[Doxxing](https://en.wikipedia.org/wiki/Doxing) will lead to getting sued and be called into court.`
+ [Doxxing](https://en.wikipedia.org/wiki/Doxing) will lead to getting sued and be called into court.
