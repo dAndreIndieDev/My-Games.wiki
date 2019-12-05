@@ -2,7 +2,8 @@
 
 ***
 
-* **Username** dRoot.                                                                          
+* **Username** dRoot.      
+* **Sex** Male                                                                    
 * **Date of birth** 8 March 1999 (age 20).                                                          
 * **Country** Norway.                                                                               
 * **Job/studying** Game Developer.                                                                
