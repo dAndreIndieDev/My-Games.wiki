@@ -22,5 +22,5 @@ Future games will be uploaded at https://droot.itch.io/ or [Steam](https://store
 
 ***
 
-**Note**
+**Warning**
  [Doxxing](https://en.wikipedia.org/wiki/Doxing) will lead to getting sued and be called into court.
