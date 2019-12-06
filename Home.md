@@ -19,7 +19,6 @@ Future games will be uploaded at https://droot.itch.io/ or [Steam](https://store
 
 **Twitter** [@dRootDEV](https://twitter.com/dRootDEV)
 
-**dRootDeveloper@protonmail.com**
 
 ***
 
