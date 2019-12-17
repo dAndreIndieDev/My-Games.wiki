@@ -14,11 +14,10 @@
 Future games will be uploaded at https://droot.itch.io/ or [Steam](https://store.steampowered.com/)
 > Personal information about me will "not" be shown due to privacy!
 
+**Warning**
+ [Doxxing](https://en.wikipedia.org/wiki/Doxing) will lead to getting called into court.
 
 ***
 ![](https://cdn.discordapp.com/attachments/620599519494537250/656512853687271424/utubeback.png)
 ***
-
-**Warning**
- [Doxxing](https://en.wikipedia.org/wiki/Doxing) will lead to getting called into court.
 
