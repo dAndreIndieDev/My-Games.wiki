@@ -4,7 +4,7 @@
 
 * **Username** dRoot.      
 * **Sex** Male                                                                    
-* **Date of birth** 8 March 1999 (age 20).                                                          
+* **Date of birth** 8,March,1999 (age 20).                                                          
 * **Country** Norway.                                                                          
 * **Job/studying** game development.                                                                
 * **What engine** I use [Godot](https://godotengine.org/) engine atm but I used Unity before and still can.               
