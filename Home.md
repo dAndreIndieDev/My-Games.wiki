@@ -16,15 +16,9 @@ Future games will be uploaded at https://droot.itch.io/ or [Steam](https://store
 
 
 ***
-
-
-**Discord** 0000#0001
-
-**Twitter** [@dRootDEV](https://twitter.com/dRootDEV)
-
-**mail** dRootDeveloper@protonmail.com
-
+![](https://cdn.discordapp.com/attachments/620599519494537250/656512853687271424/utubeback.png)
 ***
 
 **Warning**
  [Doxxing](https://en.wikipedia.org/wiki/Doxing) will lead to getting called into court.
+
