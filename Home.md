@@ -10,7 +10,7 @@
 * **What engine** I use [Godot](https://godotengine.org/) engine atm but I used Unity before and still can.               
 * **Script language** I use atm [GDscript](https://docs.godotengine.org/en/3.1/getting_started/scripting/gdscript/index.html) but I used `C#` before when I worked on Unity projects.   
 
-> No personal information will be shown due to privacy and protected by the law!
+> Personal information about me will "not" be shown due to privacy!
 
 Future games will be uploaded at https://droot.itch.io/ or [Steam](https://store.steampowered.com/)
 
