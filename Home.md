@@ -14,6 +14,8 @@
 Future games will be uploaded at https://droot.itch.io/ or [Steam](https://store.steampowered.com/)
 > Personal information about me will "not" be shown due to privacy!
 
+My development at https://trello.com/b/Wz6nTi8R/roots-development
+
 **Warning**
  [Doxxing](https://en.wikipedia.org/wiki/Doxing) will lead to getting called into court.
 
