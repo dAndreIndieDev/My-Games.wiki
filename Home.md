@@ -13,7 +13,7 @@
 
 Future games will be uploaded at https://droot.itch.io/ or [Steam](https://store.steampowered.com/)
 
-Information what I do is at https://trello.com/b/Wz6nTi8R/roots-development
+Development - https://trello.com/b/Wz6nTi8R/roots-development
 
 > Personal information about me will "not" be shown due to privacy!
 
