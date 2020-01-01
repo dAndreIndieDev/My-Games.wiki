@@ -13,7 +13,7 @@
 > Personal information about me will "not" be shown due to privacy!
 
 **Warning**
- [Doxxing](https://en.wikipedia.org/wiki/Doxing) will lead to getting called into court.
+ [Doxing](https://en.wikipedia.org/wiki/Doxing) will lead to getting sued and called into court!
 ***
 
 Future games will be uploaded at https://droot.itch.io/ or [Steam](https://store.steampowered.com/)
