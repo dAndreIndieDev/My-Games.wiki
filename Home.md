@@ -1,7 +1,7 @@
 # My Wiki
 
 ***
-[![](https://i.ibb.co/JrZy07r/fprivatestatus.png)]()
+
 * **Username** dRoot. 
 * **Real name** -     
 * **Gender** Male                                                                    
