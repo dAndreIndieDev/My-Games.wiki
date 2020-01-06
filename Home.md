@@ -4,7 +4,7 @@
 
 * **Username** dRoot. 
 * **Real name** -     
-* **Sex** Male                                                                    
+* **Gender** Male                                                                    
 * **Date of birth** -                                                         
 * **Country** -                                                                         
 * **Job/studying** game development.                                                                
