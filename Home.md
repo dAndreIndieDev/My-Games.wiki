@@ -18,4 +18,4 @@
 
 Future games will be uploaded at https://droot.itch.io/ or [Steam](https://store.steampowered.com/)
 
-Development -> https://trello.com/b/Wz6nTi8R/roots-development
+Development -> https://trello.com/b/Wz6nTi8R/roots-development 
