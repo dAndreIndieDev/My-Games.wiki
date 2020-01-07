@@ -4,7 +4,7 @@
 
 My name is Andrè and my job is game development & community manager 
 
-**Information about the game developer company**
+**Want information about the company?** Click [here]()
 
 
 
