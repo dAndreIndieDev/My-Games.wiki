@@ -14,5 +14,3 @@
 **Warning!**
  [Doxing](https://en.wikipedia.org/wiki/Doxing) will lead to getting sued and called into court!
 ***
-
-Future games will be uploaded at https://droot.itch.io/ or [Steam](https://store.steampowered.com/)
