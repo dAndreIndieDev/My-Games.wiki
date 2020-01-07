@@ -4,8 +4,7 @@
 
 My name is Andrè and my job is game development & community manager 
 
-**Want information about the company?** 
-https://twitter.com/dDevAndreR/status/1212789725272137730
+**Want information about the company?** Click [here](https://twitter.com/dDevAndreR/status/1212789725272137730)
 
 
 
