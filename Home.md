@@ -2,8 +2,7 @@
 
 ***
 
-* **Username** dRoot. 
-* **Real name** -     
+* **Real name** Andrè  
 * **Gender** Male                                                                    
 * **Date of birth** -                                                         
 * **Country** -                                                                         
