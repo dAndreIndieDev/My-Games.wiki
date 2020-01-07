@@ -4,7 +4,9 @@
 
 My name is Andrè and my job is game development & community manager 
 
-Informarion abour 
+**Information about the game developer company**
+
+
 
 
 
